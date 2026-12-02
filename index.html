@@ -506,11 +506,11 @@ strong.course { font-weight: 800; color: var(--ink); }
     <div class="intro-top">
       <p class="motto">Para saber a dónde vas, primero tienes que saber dónde estás.</p>
       <h1>¿Qué tipo de speaker eres hoy?</h1>
-      <p class="lede">Vamos a averiguarlo para definir juntos tu camino en <span class="prog">Clarity</span>. Responde las siguientes preguntas:</p>
+      <p class="lede">Vamos a averiguarlo para definir juntos tu camino en Clarity. Responde las siguientes preguntas:</p>
     </div>
 
     <div class="levels">
-      <p class="levels-label">Los 5 niveles de <span class="prog">Clarity</span></p>
+      <p class="levels-label">Los 5 niveles de Clarity</p>
       <p class="levels-sub">Cada vez que llegas a un nivel, desbloqueas un reto exclusivo 🏆</p>
       <ol class="stairs">
         <li><div class="lvcard"><span class="em" aria-hidden="true" data-face="1">👀</span><span class="lv">Nivel 1</span><b>Observer</b></div><span class="prize locked"><i class="trophy" aria-hidden="true">🏆</i><small>Próximamente</small></span></li>
@@ -751,8 +751,6 @@ strong.course { font-weight: 800; color: var(--ink); }
   ];
   // Reading aloud needs the browser's speech recognition (Chrome, Edge, Safari). Without it, that part is left out.
   // Azure pronunciation assessment: paste here the address of your Cloudflare Worker. Empty = use the browser's recognition.
-  // Fluency students use the same test from quizclarity.immersa.com.co/fluency (redirects to ?fluency): only the home page names their program.
-  if (/[?&]fluency\b/.test(location.search)) document.querySelectorAll(".prog").forEach((el) => { el.textContent = "Fluency"; });
   const DEBUG = new URLSearchParams(location.search).has("debug");
   const AZURE_TOKEN_URL = "https://clarity-quiz-token.isabellacabarique.workers.dev/";
   // Browsers inside apps (Instagram, Facebook, WhatsApp, TikTok, LINE…) often block or hang the microphone.
